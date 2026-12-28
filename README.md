@@ -7,5 +7,4 @@ Since 2022 the data files are only in Python.
 
 It is updated after each quarter the course is taught, so the exercise numbers can change.
 
-Instructors can request the solutions by emailing the authors.  Please
-include a link to your course.
+Starting in December 2026, we have also posted the solutions in this repo.
